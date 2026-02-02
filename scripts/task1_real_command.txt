@@ -1,0 +1,3 @@
+# Task1 real: handwritten name formation
+python -m dronesim.run_task1 --name_image data/machitidze_handwritten.jpeg --N 900 --out_dir outputs/task1_real --dt 0.02 --T 30 --seed 0 --init_mode square --init_scale 1.0
+

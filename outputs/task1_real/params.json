@@ -1,0 +1,52 @@
+{
+  "task": 1,
+  "input_image": "data/machitidze_handwritten.jpeg",
+  "N": 900,
+  "dt": 0.02,
+  "T": 30.0,
+  "render_fps": 30,
+  "seed": 0,
+  "init_mode": "square",
+  "init_scale": 1.0,
+  "init_bbox": {
+    "xmin": -7.605760963026655,
+    "xmax": 7.041702493551162,
+    "ymin": -2.2896253602305476,
+    "ymax": 2.393371757925072
+  },
+  "targets": {
+    "candidate_points_count": 2489,
+    "final_target_count": 900,
+    "chosen_scale": 2.0,
+    "chosen_r_min": 0.06,
+    "border_trim_frac": 0.035
+  },
+  "safety": {
+    "R_safe": 0.054,
+    "R_safe_explanation": "R_safe = 0.9 * chosen_r_min",
+    "final_min_pairwise_distance": 0.06499411667638381
+  },
+  "dynamics": {
+    "model": "first_order_overdamped",
+    "move_duration": 6.0,
+    "k_att": 2.5,
+    "k_rep": 1.0,
+    "v_max": 1.5,
+    "initial_velocity": "zero (first-order model)"
+  },
+  "metrics": {
+    "mean_assigned_dist": 5.837055554285447e-15,
+    "max_assigned_dist": 9.155133597044475e-15,
+    "pct_within_0.10": 100.0,
+    "pct_within_0.05": 100.0,
+    "mean_speed_last": 0.0,
+    "mean_displacement": 0.8280890301934187
+  },
+  "environment": {
+    "python_version": "3.13.7",
+    "numpy_version": "2.3.4",
+    "scipy_version": "1.16.2",
+    "matplotlib_version": "3.10.0",
+    "cv2_version": "4.13.0"
+  }
+}

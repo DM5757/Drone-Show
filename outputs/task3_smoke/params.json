@@ -1,0 +1,31 @@
+{
+  "task": 3,
+  "video": "data/task3_clean_circle.avi",
+  "prev_npz": "outputs/task2/trajectories.npz",
+  "N": 900,
+  "dt": 0.02,
+  "T": 8.0,
+  "seed": 0,
+  "fps_video": 30.0,
+  "dt_video": 0.03333333333333333,
+  "max_frames": 120,
+  "extract_stride": 2,
+  "loop_video": true,
+  "transition_T": 6.0,
+  "gains": {
+    "kp": 6.0,
+    "kd": 3.0,
+    "kv": 2.5
+  },
+  "render": {
+    "no_render": true,
+    "render_stride": 3
+  },
+  "environment": {
+    "python_version": "3.13.7",
+    "numpy_version": "2.3.4",
+    "scipy_version": "1.16.2",
+    "matplotlib_version": "3.10.0",
+    "cv2_version": "4.13.0"
+  }
+}

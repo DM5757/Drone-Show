@@ -1,0 +1,74 @@
+{
+  "task": 3,
+  "video": "data/task3_motion_circle.avi",
+  "prev_npz": "outputs/task2/trajectories.npz",
+  "N": 900,
+  "dt": 0.02,
+  "T_total": 30.0,
+  "T_transition": 8.0,
+  "T_tracking": 22.0,
+  "seed": 0,
+  "fps_video": 30.0,
+  "dt_video": 0.03333333333333333,
+  "max_frames": -1,
+  "extract_stride": 1,
+  "loop_video": true,
+  "transition_T": 8.0,
+  "gains": {
+    "kp": 40.0,
+    "kd": 16.0,
+    "kv": 8.0
+  },
+  "render": {
+    "no_render": false,
+    "render_stride": 2,
+    "render_fps": null,
+    "save_gif": false
+  },
+  "mapping": {
+    "mapping_scale": 0.008333333333333333,
+    "derived_world_height": 4.5,
+    "world_width": 8.0,
+    "world_height": 4.5
+  },
+  "targets": {
+    "mode": "filled_centroid",
+    "chosen_r_min": 0.03
+  },
+  "safety": {
+    "R_safe": 0.027,
+    "R_safe_computed": 0.027,
+    "R_safe_override": false,
+    "final_min_pairwise_distance": 0.026995393977260595
+  },
+  "dynamics": {
+    "k_rep": 0.03,
+    "v_max": 8.0,
+    "k_rep_override": true,
+    "v_max_override": true
+  },
+  "environment": {
+    "python_version": "3.13.7",
+    "numpy_version": "2.3.4",
+    "scipy_version": "1.16.2",
+    "matplotlib_version": "3.10.0",
+    "cv2_version": "4.13.0"
+  },
+  "metrics": {
+    "mean_dist_to_target": 0.06123988454927275,
+    "max_dist_to_target": 0.06631566245989226,
+    "pct_within_0.10": 100.0,
+    "pct_within_0.05": 0.0,
+    "mean_dist_over_time": 0.22338172123061514,
+    "pct_within_0.10_over_time": 20.436976486022807,
+    "pct_within_0.05_over_time": 9.081441114138663
+  },
+  "assignment": {
+    "mode": "direct",
+    "mean_initial_distance": 2.239938632111527
+  },
+  "video_stats": {
+    "frames_extracted": 360,
+    "total_sim_steps": 1502
+  }
+}

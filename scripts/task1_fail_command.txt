@@ -1,0 +1,2 @@
+# Task1 fail: failure case with bad handwriting image
+python -m dronesim.run_task1 --name_image data/bad_handwritten.jpeg --N 900 --out_dir outputs/task1_fail --T 30 --dt 0.02 --init_mode square --init_scale 1.0 --seed 0 --case_tag fail --fail_ok

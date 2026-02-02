@@ -1,0 +1,15 @@
+task = 1
+N = 900
+dt = 0.02
+T = 30.0
+seed = 0
+chosen_scale = 2.000000
+chosen_r_min = 0.060000
+R_safe = 0.054000
+final_min_pairwise_distance = 0.060224
+mean_assigned_dist = 0.000000
+max_assigned_dist = 0.000000
+pct_within_0.10 = 100.000
+pct_within_0.05 = 100.000
+mean_speed_last = 0.000000
+mean_displacement = 2.997330
